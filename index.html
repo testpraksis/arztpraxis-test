@@ -1,17 +1,157 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="de">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.5">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000}
-    span.s1 {font-kerning: none}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arztpraxis Dr. Muster - Testseite</title>
+    <style>
+        /* Grunddesign */
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; margin: 0; color: #333; background-color: #fdfdfd; }
+        
+        /* Kopfzeile */
+        header { background: white; padding: 1.5rem; border-bottom: 4px solid #0056b3; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        header h1 { margin: 0; color: #0056b3; font-size: 1.8rem; }
+        header p { margin: 5px 0 0; color: #666; font-style: italic; }
+
+        /* Hero Bereich mit Bild */
+        .hero { 
+            position: relative;
+            background-image: url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2000&auto=format&fit=crop'); 
+            background-size: cover; 
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .hero-overlay { 
+            background: rgba(0, 86, 179, 0.7); /* Blau-transparenter Schleier */
+            padding: 3rem;
+            border-radius: 10px;
+            max-width: 600px;
+        }
+        .hero h2 { font-size: 2.2rem; margin-top: 0; }
+
+        /* Button Styling */
+        .btn { 
+            display: inline-block;
+            background: #28a745; 
+            color: white; 
+            padding: 15px 30px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: bold; 
+            font-size: 1.2rem;
+            transition: background 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .btn:hover { background: #218838; }
+
+        /* Inhalts-Container */
+        .container { max-width: 900px; margin: auto; padding: 3rem 1.5rem; }
+        
+        /* Leistungen Raster */
+        .services { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-top: 2rem; }
+        .service-card { 
+            background: white; 
+            padding: 1.5rem; 
+            border-radius: 12px; 
+            border-left: 5px solid #0056b3;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        .service-card h4 { margin-top: 0; color: #0056b3; }
+
+        /* Kontakt & Zeiten */
+        .info-section { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 40px; 
+            margin-top: 4rem; 
+            padding-top: 2rem; 
+            border-top: 1px solid #eee; 
+        }
+        .info-box h3 { color: #0056b3; border-bottom: 2px solid #e9ecef; padding-bottom: 10px; }
+        .phone-link { color: #0056b3; text-decoration: none; font-weight: bold; font-size: 1.1rem; }
+
+        /* Fußzeile */
+        .footer { background: #222; color: #aaa; text-align: center; padding: 2.5rem; margin-top: 4rem; font-size: 0.9rem; }
+        .footer a { color: #eee; text-decoration: none; margin: 0 10px; }
+
+        /* Handy-Optimierung */
+        @media (max-width: 700px) { 
+            .services, .info-section { grid-template-columns: 1fr; }
+            .hero { height: auto; padding: 4rem 1rem; }
+            .hero h2 { font-size: 1.6rem; }
+        }
+    </style>
 </head>
 <body>
-<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt; &lt;html lang="de"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;meta name="viewport"content="width=device-width, initial-scale=1.0"&gt; &lt;title&gt;Arztpraxis Dr. Muster - Testseite&lt;/title&gt; &lt;style&gt; body { font-family: 'Arial', sans-serif; line-height: 1.6; margin: 0; color: #333; } header { background: #f8f9fa; padding: 1rem; border-bottom: 3px solid #0056b3; text-align: center; } .hero { background: #0056b3; color: white; padding: 4rem 2rem; text-align: center; } .container { max-width: 800px; margin: auto; padding: 2rem; } .services { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; } .service-card { background: #e9ecef; padding: 1.5rem; border-radius: 8px; } .footer { background: #333; color: white; text-align: center; padding: 2rem; margin-top: 2rem; } .btn { background: #28a745; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; } &lt;/style&gt; &lt;/head&gt;&lt;body&gt; &lt;header&gt; &lt;h1&gt;Praxis Dr. Med. Vorname Nachname&lt;/h1&gt; &lt;p&gt;Ihre Hausarztpraxis in der Musterstadt&lt;/p&gt;&lt;/header&gt; &lt;section class="hero"&gt; &lt;h2&gt;Willkommen in unserer Praxis&lt;/h2&gt; &lt;p&gt;Wir nehmen uns Zeit für Ihre Gesundheit. Jetzt auch online Termine anfragen.&lt;/p&gt;&lt;br&gt; &lt;a href="#" class="btn"&gt;Termin anfragen&lt;/a&gt; &lt;/section&gt; &lt;divclass="container"&gt; &lt;h3&gt;Unsere Leistungen&lt;/h3&gt; &lt;div class="services"&gt; &lt;div class="service-card"&gt;&lt;h4&gt;Allgemeinmedizin&lt;/h4&gt; &lt;p&gt;Vorsorgeuntersuchungen und akute Behandlungen.&lt;/p&gt; &lt;/div&gt; &lt;div class="service-card"&gt; &lt;h4&gt;Check-up 35+&lt;/h4&gt; &lt;p&gt;Regelmäßige Gesundheitsprüfung für Ihre Sicherheit.&lt;/p&gt; &lt;/div&gt; &lt;/div&gt;&lt;h3&gt;Öffnungszeiten&lt;/h3&gt; &lt;p&gt;Mo - Fr: 08:00 - 12:00 Uhr&lt;br&gt;Mo, Di, Do: 15:00 - 18:00 Uhr&lt;/p&gt; &lt;/div&gt; &lt;divclass="footer"&gt; &lt;p&gt;&amp;copy; 2026 Arztpraxis Dr. Muster | &lt;a href="#" style="color:white"&gt;Impressum&lt;/a&gt;&lt;/p&gt; &lt;/div&gt;&lt;/body&gt; &lt;/html&gt;</span></p>
+
+<header>
+    <h1>Hausarztpraxis Dr. Med. Vorname Nachname</h1>
+    <p>Kompetenz & Vertrauen für Ihre Gesundheit</p>
+</header>
+
+<section class="hero">
+    <div class="hero-overlay">
+        <h2>Willkommen in unserer Praxis</h2>
+        <p>Wir sind für Sie da. Rufen Sie uns direkt an, um einen Termin zu vereinbaren:</p>
+        <br>
+        <a href="tel:01234123456" class="btn">📞 Jetzt anrufen: 01234-123456</a>
+    </div>
+</section>
+
+<div class="container">
+    <h3 style="text-align: center; font-size: 1.8rem; color: #0056b3;">Unsere Leistungen</h3>
+    <div class="services">
+        <div class="service-card">
+            <h4>Allgemeinmedizin</h4>
+            <p>Umfassende Betreuung für die ganze Familie, Vorsorge und akute Hilfe.</p>
+        </div>
+        <div class="service-card">
+            <h4>Vorsorge-Checkups</h4>
+            <p>Früherkennung ist wichtig. Wir bieten alle Kassen-Checks an.</p>
+        </div>
+        <div class="service-card">
+            <h4>Labor & Diagnostik</h4>
+            <p>Blutuntersuchungen, EKG und Lungenfunktion direkt vor Ort.</p>
+        </div>
+        <div class="service-card">
+            <h4>Impfberatung</h4>
+            <p>Wir halten Ihren Impfschutz aktuell – für Alltag und Reise.</p>
+        </div>
+    </div>
+
+    <div class="info-section">
+        <div class="info-box">
+            <h3>Kontakt</h3>
+            <p>
+                <strong>Telefon:</strong> <a href="tel:01234123456" class="phone-link">01234 - 123456</a><br>
+                <strong>E-Mail:</strong> info@praxis-muster.de<br>
+                <strong>Adresse:</strong> Musterstraße 12, 12345 Musterstadt
+            </p>
+        </div>
+        <div class="info-box">
+            <h3>Öffnungszeiten</h3>
+            <p>
+                Mo - Fr: 08:00 - 12:00 Uhr<br>
+                Mo, Di, Do: 15:00 - 18:00 Uhr<br>
+                <em>Und nach telefonischer Vereinbarung</em>
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="footer">
+    <p>&copy; 2026 Hausarztpraxis Dr. Muster</p>
+    <p>
+        <a href="#">Impressum</a> | 
+        <a href="#">Datenschutz</a> | 
+        <a href="#">Barrierefreiheit</a>
+    </p>
+</div>
+
 </body>
 </html>
